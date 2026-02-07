@@ -1,0 +1,24 @@
+# Environment variables (SECRETS)
+.env
+.env.local
+backend/.env
+frontend/.env
+
+# Dependencies
+node_modules/
+package-lock.json
+
+# Build files
+build/
+dist/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+backend/.env
+frontend/.env
+.env
